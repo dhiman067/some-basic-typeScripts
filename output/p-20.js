@@ -16,6 +16,6 @@ function calculateRentalFee(vehicle, minutes) {
 }
 console.log(calculateRentalFee("scooter", 20));
 console.log(calculateRentalFee("ebike", 20));
-console.log(calculateRentalFee("moped", -20));
+// console.log(calculateRentalFee("moped",-20));
 console.log(calculateRentalFee("moped", 0));
 //# sourceMappingURL=p-20.js.map
