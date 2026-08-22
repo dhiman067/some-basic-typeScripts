@@ -10,5 +10,6 @@ function getDistanceSummary(distances) {
 }
 console.log(getDistanceSummary([4, 6, 5, 9]));
 console.log(getDistanceSummary([10, 10]));
+console.log(getDistanceSummary([10, 10, 15]));
 console.log(getDistanceSummary([]));
 //# sourceMappingURL=p-26.js.map
